@@ -4,101 +4,128 @@
 
 # Noomy
 
-### The local-first AI desktop workspace built to actually finish the job.
+### One local-first AI desktop workspace for thinking, building, browsing, and shipping.
 
-**A live built-in browser your agent drives in plain sight. A native multi-engine work panel. Multi-agent teams, total model freedom, and local data ownership.**
+**Generative A2UI interfaces, a live built-in browser agent, a multi-engine code & file workbench, parallel Subagent teams, offline voice, remote SSH, and total model freedom — running natively on your machine.**
 
 <br />
 
 **[Download Latest (`v0.1.9`) →](https://github.com/NextAI-Nova/noomy-release/releases/latest)** &nbsp;·&nbsp;
 **[All Releases](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
+**[Capabilities](#what-noomy-can-do)** &nbsp;·&nbsp;
 **[Install Guide](#first-launch--installation-guide)** &nbsp;·&nbsp;
 **[简体中文](README.zh-CN.md)**
 
 <br />
 
-`Local-first` · `Built-in Browser Agent` · `Model-agnostic` · `Plugin-powered` · `macOS & Windows`
+`A2UI Generative UI` · `Live Browser Agent` · `Multi-Engine Workbench` · `Agent / Plan / Goal` · `Subagent Teams` · `Offline Voice` · `Remote SSH` · `Plugin & MCP Platform` · `324+ Models`
 
 </div>
 
 ---
 
-## Not another chat wrapper
+## Why Noomy?
 
-Most AI tools trap real work inside a narrow chat box or lock you to one vendor's model and cloud.
+Most AI tools leave you copying Markdown between a narrow chat window, terminal tabs, a browser, and half a dozen SaaS dashboards.
 
-**Noomy gives AI agents a dedicated, persistent desktop workspace of their own** — pairing an autonomous execution engine with a real interactive browser, multi-engine file and diff workbenches, live HTML/UI previews, parallel Subagent teams, and native Rust persistence on your machine.
+**Noomy gives AI agents a complete native desktop operating environment of their own.** Instead of dumping walls of plain text, the agent renders interactive charts, maps, forms, and live HTML right inside the conversation, edits real files and diffs beside it, drives an embedded browser with one-click human takeover, delegates to specialist Subagent teams, works over SSH on remote servers, and keeps every project, credential, and transcript under your roof.
+
+---
+
+## What Noomy Can Do
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Live Built-in Browser Agent
+### Interactive A2UI, Live HTML & Image Creation
 
-Watch your agent browse, click, fill forms, scroll, and debug inside an embedded browser with a **live action cursor bubble & flowing edge aura**.
+Agents communicate with real interactive interfaces — not static text walls.
 
-- **1-Click Takeover & Pause** whenever login, 2FA, or manual verification needs you
-- **HTTPS-first loading**, element annotation (**Ask Noomy**), and live Console/Network diagnostics
-- **Isolated browser profiles** and local browser session import
+- **Rich A2UI Component Surfaces**: **12 chart types** (Line, Area, Bar, Pie, Scatter, Heatmap, Sparkline, Radar, Candlestick, Treemap, Sankey, Gauge), **interactive MapLibre maps & route planners** (`MapView`, `RouteMap`, `LocationCard`, `PlaceList`), `DataTable`, `ComparisonTable`, `StatGroup`, `Timeline`, `Agenda`, weather/stock/receipt/event cards, and interactive forms with action replay
+- **Inline Live HTML Previews**: render, expand, and iterate on live web deliverables with quote-to-revise loops
+- **Conversational Image Generation & Editing**: generate and refine images directly inside any task
 
 </td>
 <td width="50%" valign="top">
 
-### Native Multi-Engine Work Panel
+### Live Built-in Browser Agent
 
-Stop squinting at raw text walls. Review, edit, and verify deliverables right beside the conversation.
+An embedded Chromium workbench your agent drives in plain sight — ready for you to step in anytime.
 
-- Virtualized workspace explorer + **Monaco code & diff viewer**
-- **TipTap Markdown**, CSV tables, Mermaid/SVG diagrams, and media viewers
-- **Inline live HTML previews** and interactive **A2UI surfaces** (forms, charts, cards)
-- **Numbered file quotes** attached straight back into chat
+- **Visible Live Execution**: follows the agent with real-time cursor action bubbles and a flowing edge aura
+- **1-Click Takeover & Pause**: take the wheel instantly for logins, 2FA, CAPTCHAs, or manual inspection
+- **HTTPS-First & Inspectable**: element annotation (**Ask Noomy**), responsive device presets, isolated browser profiles, Chrome/Safari/local session import (cookies & LocalStorage), and live Console/Network diagnostics
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### Native Multi-Engine File & Diff Workbench
+
+Inspect, edit, and verify deliverables alongside the conversation without juggling extra windows.
+
+- **Multi-Engine Viewers**: virtualized workspace explorer, **Monaco code & Git diff viewer**, **TipTap rich Markdown**, CSV tables, Mermaid/SVG diagrams, audio/video/image viewers
+- **Precision Quoting**: select exact lines and attach **numbered file quotes** or **message excerpt annotations** straight into your next prompt
+- **Review Artifacts**: track workspace diffs and generated outputs per session
+
+</td>
 <td width="50%" valign="top">
 
 ### Agent · Plan · Goal + Subagent Teams
 
-Match the workflow to the stakes of the task — and scale beyond a single context window.
+Control how carefully an agent acts — and scale beyond a single context window.
 
-- **Agent** for direct execution, **Plan** for review-first edits, **Goal** for target-locked runs
-- Delegate research, implementation, and review to **parallel Subagents**
-- **Scheduled Tasks**, cross-session **local Memory**, and automatic crash recovery
-
-</td>
-<td width="50%" valign="top">
-
-### Total Model Freedom
-
-Never rebuild your workflow around a single provider.
-
-- Connect **OpenAI, Anthropic, Gemini, DeepSeek, Ollama, LM Studio**, or any custom compatible gateway
-- Switch models and adjust **reasoning / thinking effort** mid-session
-- Automatic retries, context accounting, and **OS Keychain** credential isolation
+- **Three Execution Contracts**: **Agent** for direct execution, **Plan** for read-only research into an immutable approval plan before any edit runs, and **Goal** for autonomous work against agreed acceptance criteria
+- **Subagent Teams**: 5 built-in specialist roles plus custom roles with per-role model routing, avatars, and isolated tool grants running in parallel
+- **Queueing & Crash Recovery**: queue follow-ups mid-run, interrupt cleanly, or resume interrupted sessions across restarts
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Plugin & MCP Architecture
+### Scheduled Tasks, Memory & Offline Voice
 
-Extend what the agent knows and what the desktop can do.
+Turn one-off prompts into repeatable daily workflows and capture ideas hands-free.
 
-- Tools, Skills, custom Slash Commands, **MCP Servers**, Work Panel views, **Floating Widgets**, Themes, Voice workflows, and background Services
-- Modular `.piplug` extensions cleanly sandboxed with explicit permissions
+- **Scheduled Tasks**: run prompts automatically on daily, weekly, or custom schedules with inspectable run history and full transcripts
+- **Scoped Local Memory**: inspectable personal global memory paired with isolated per-project memory that stays cleanly separated
+- **Offline Speech-to-Text**: local voice input powered by `transcribe-cpp` with Apple Silicon Metal acceleration — zero audio leaves your device
 
 </td>
 <td width="50%" valign="top">
 
-### Local-First Native Core
+### 1-Click Migration, Remote SSH & Encrypted Sync
 
-Fast startup, responsive UI even across hundreds of sessions, and zero mandatory cloud lock-in.
+Bring your existing workflows in seconds and carry your setup anywhere.
 
-- Powered by a native **Rust Host Core** + local **SQLite** database
-- Projects, transcripts, settings, and logs remain on your machine
-- Granular **Allow / Ask / Deny** permission gate for sensitive operations
+- **Drop-in Import**: import local sessions, model configs, Skills, and MCP servers from **Claude Code, Codex, OpenCode, and Pi**
+- **Remote SSH Workspaces (RACP)**: connect to remote Linux/dev servers and work with the same native file, diff, and agent workbench
+- **Encrypted S3 Config Vault**: sync portable settings, providers, Skills, and plugins across devices with end-to-end encryption — without uploading private chats or source code
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 324+ Models & Total Provider Freedom
+
+The model is a swappable engine — never a lock-in trap.
+
+- **Bundled 324+ Provider Catalog**: connect **OpenAI, Anthropic, Gemini, DeepSeek, Ollama, LM Studio**, or any OpenAI/Anthropic-compatible custom gateway
+- **Per-Turn Controls**: swap models and tune **reasoning / thinking effort** mid-session with automatic up-to-10x retry recovery and per-request context usage telemetry
+
+</td>
+<td width="50%" valign="top">
+
+### Full-Stack Plugins, Rust Core & OS Security
+
+Built from the ground up as an extensible, high-speed local platform.
+
+- **`.piplug` Plugin & MCP Platform**: extend tools, Skills, Slash Commands, MCP Servers, Work Panel tabs, Floating Widgets, Quick Launcher (`Option+Space`), Themes, and background services
+- **Native Rust Host Core + SQLite**: snappy responsiveness across hundreds of sessions, **OS Keychain** secret isolation, explicit **Allow / Ask / Deny** permission gates, **Luminous** themes, and **9 shipped UI languages**
 
 </td>
 </tr>
@@ -116,29 +143,29 @@ Fast startup, responsive UI even across hundreds of sessions, and zero mandatory
 | **macOS** | Intel (`x64`) | `.dmg` | [Noomy-0.1.9-x64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-x64.dmg) |
 | **Windows** | `x64` | Setup `.exe` | [Noomy-Setup-0.1.9.exe](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-Setup-0.1.9.exe) |
 
-> **Which files do I need?**
-> You only need the `.dmg` (macOS) or `Noomy-Setup-<version>.exe` (Windows) above.
-> `*-mac.zip`, `latest-mac.yml`, `*.blockmap`, and `latest.yml` on the Releases page are metadata and delta files used automatically by Noomy's built-in updater.
+> **Which file should I download?**
+> End users only need the `.dmg` (macOS) or `Noomy-Setup-<version>.exe` (Windows) above.
+> `*-mac.zip`, `latest-mac.yml`, `*.blockmap`, and `latest.yml` on the Releases page are updater metadata files used automatically by Noomy's in-app updater.
 
 ---
 
 ## First-Launch & Installation Guide
 
-Noomy is currently in **Early Preview (`0.1.x`)**. At this stage, installers are **not yet signed with a paid Apple Developer ID notarization or Windows Authenticode certificate** (macOS builds use an ad-hoc integrity signature).
+Noomy is currently in **Early Preview (`0.1.x`)**. At this stage, installers carry **no paid Apple Developer ID notarization or Windows Authenticode certificate** (macOS builds use an ad-hoc integrity signature).
 
-Because of this, macOS and Windows will show a standard first-launch security prompt. Only download installers from [NextAI-Nova/noomy-release](https://github.com/NextAI-Nova/noomy-release/releases), where GitHub publishes the SHA-256 digest for every asset.
+Because of this, macOS and Windows display a standard first-launch trust prompt. Only download installers from [NextAI-Nova/noomy-release](https://github.com/NextAI-Nova/noomy-release/releases), where GitHub publishes the SHA-256 digest for every asset.
 
 ### macOS (`macOS 15 Sequoia` and later)
 
 1. Open the downloaded `.dmg` and drag **Noomy** into your **Applications** folder.
-2. Double-click **Noomy** in Applications once, then handle the prompt depending on which dialog macOS shows:
+2. Double-click **Noomy** in Applications once, then follow whichever prompt macOS shows:
 
 <details open>
 <summary><strong>Situation A: "Apple could not verify Noomy is free of malware"</strong></summary>
 
 1. Click **Done** on the popup.
 2. Open **System Settings → Privacy & Security**.
-3. Scroll down to the **Security** section and click **Open Anyway** next to Noomy.
+3. Scroll down to **Security** and click **Open Anyway** next to Noomy.
 4. Confirm with Touch ID or your Mac password. You only need to do this once.
 
 </details>
@@ -146,17 +173,17 @@ Because of this, macOS and Windows will show a standard first-launch security pr
 <details open>
 <summary><strong>Situation B: macOS 15+ says "Noomy is damaged and can’t be opened"</strong></summary>
 
-Starting with macOS 15 (Sequoia), unnotarized apps downloaded by a browser carry macOS's `com.apple.quarantine` attribute and are often shown as *"damaged"* instead of offering the *"Open Anyway"* option.
+On macOS 15 (Sequoia)+, unnotarized apps downloaded through a browser carry the `com.apple.quarantine` extended attribute and are commonly reported as *"damaged"* without offering an *"Open Anyway"* button.
 
-The package is **not corrupted** — clear the download quarantine flag on **Noomy.app only** in Terminal:
+The installer is **not corrupted** — clear the quarantine flag on **Noomy.app only** in Terminal:
 
 ```bash
 xattr -cr /Applications/Noomy.app
 ```
 
-Then open **Noomy** normally from Applications or Spotlight.
+Then launch **Noomy** normally from Applications or Spotlight.
 
-> Do **not** disable Gatekeeper system-wide (`spctl --master-disable`). Clearing quarantine on `/Applications/Noomy.app` leaves macOS protection intact for every other app.
+> Do **not** disable Gatekeeper globally (`spctl --master-disable`). Clearing quarantine on `/Applications/Noomy.app` preserves full macOS protection for every other app.
 
 </details>
 
@@ -174,13 +201,13 @@ Then open **Noomy** normally from Applications or Spotlight.
 - **Native Multi-Engine File Workbench**: Virtualized explorer, Monaco code/diff viewer, TipTap Markdown, CSV, Mermaid/SVG, media viewers, and numbered file quotes to chat.
 - **Identity & Keychain Isolation**: Complete Noomy workspace identity with isolated macOS development Keychain storage.
 
-See the full release notes on [`v0.1.9`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9).
+Full release details: [`v0.1.9`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9).
 
 ---
 
 ## About This Repository
 
-This public repository distributes **official compiled installers and auto-updater feeds** for **Noomy** only — application source code is not hosted here. Each release is verified before publication, with SHA-256 checksums available directly under each release's **Assets**.
+This public repository distributes **official compiled installers and auto-updater feeds** for **Noomy** only — source code is not hosted here. Every asset is verified before upload, with SHA-256 checksums published directly in each release's **Assets**.
 
 <div align="center">
 
