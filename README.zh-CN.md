@@ -4,101 +4,128 @@
 
 # Noomy
 
-### 不止于对话。本地优先的 AI 桌面工作台，真正替你把活干完。
+### 为真正把事做完而生的本地优先 AI 桌面工作台。
 
-**看得见且可随时接管的内置浏览器 Agent、原生多引擎文件与 Diff 工作台、多 Agent 团队编排、模型自由与本地数据主权。**
+**对话内原生生成交互式 A2UI 界面、看得见且可随时接管的内置浏览器 Agent、多引擎代码与文件工作台、并行 Subagent 团队、离线语音输入、远程 SSH 与彻底的模型自由——全部原生运行在你的电脑上。**
 
 <br />
 
 **[下载最新版 (`v0.1.9`) →](https://github.com/NextAI-Nova/noomy-release/releases/latest)** &nbsp;·&nbsp;
-**[历史版本列表](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
+**[所有历史版本](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
+**[核心能力一览](#核心能力全景)** &nbsp;·&nbsp;
 **[安装指南（Mac / Win）](#首次安装与启动说明)** &nbsp;·&nbsp;
 **[English](README.md)**
 
 <br />
 
-`本地优先` · `内置浏览器 Agent` · `模型自由` · `插件生态` · `macOS & Windows`
+`A2UI 生成式界面` · `内置浏览器 Agent` · `多引擎工作台` · `Agent / Plan / Goal` · `Subagent 团队` · `离线语音` · `远程 SSH` · `插件与 MCP 平台` · `324+ 模型生态`
 
 </div>
 
 ---
 
-## 不是又一个聊天套壳工具
+## 为什么选择 Noomy？
 
-市面上大多数 AI 工具把复杂工作困在窄小的对话框里，或者把你的工作流锁死在单一模型和云端环境里。
+大多数 AI 工具把真实工作困在窄小的纯文本聊天框里，让你在终端、编辑器、浏览器和网页仪表盘之间反复来回复制粘贴。
 
-**Noomy 为 AI Agent 打造了一整套独立、持久、可扩展的桌面工作空间**——将自主执行引擎与真实可控内置浏览器、多引擎代码/Diff/文档预览面板、交互式页面呈现、并行 Subagent 团队以及本地 Rust 持久化底座融为一体。
+**Noomy 为 AI Agent 打造了一套完整的本地桌面工作环境。** Agent 不再只吐一大段 Markdown 文本，而是能直接在对话里渲染交互式图表、地图、表单和实时网页，在右侧多引擎工作台查看代码与 Git Diff，操作看得见且随时可接管的内置浏览器，拆分任务给多个并行 Subagent，通过 SSH 管理远程服务器，并把所有项目数据、凭证与记录牢牢留在本地。
+
+---
+
+## 核心能力全景
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 看得见的内置浏览器 Agent
+### A2UI 生成式界面、实时 HTML 与生图
 
-Agent 可在内置浏览器中真实完成访问、点击、填表、滚动与排错，界面实时呈现 **鼠标操作气泡与流光接管边框**。
+不止返回纯文本，Agent 直接在对话中交付可交互的界面与可视化成果。
 
-- 遇到登录、验证码或人工确认时 **一键接管 / 暂停**
-- 默认 HTTPS 优先加载、元素批注追问（**Ask Noomy**）与实时 Console / Network 诊断
-- 支持隔离浏览器配置（Profile）与本地浏览器会话导入
+- **全量 A2UI 交互组件引擎**：支持 **12 种专业图表**（折线、面积、柱状、饼图、散点、热力图、迷你趋势、雷达、K 线、矩形树图、桑基图、仪表盘）、**MapLibre 交互式地图与路径规划**（`MapView`、`RouteMap`、`LocationCard`、`PlaceList`）、数据表/对比表/指标卡/时间线/日程，以及天气、股票、票据、活动卡和可回放动作的交互表单
+- **内嵌实时 HTML 预览**：对话内直接预览网页交付物，支持展开全览与局部引用修改闭环
+- **对话式 AI 生图与改图**：直接在工作流中生成和编辑图像资产
 
 </td>
 <td width="50%" valign="top">
 
-### 原生多引擎工作台
+### 看得见的内置浏览器 Agent
 
-告别在纯文本里翻找结果，直接在对话旁审阅、编辑和验证真实交付物。
+把浏览器直接装进工作台里——Agent 的每一步操作都透明可控。
 
-- 虚拟化文件浏览器 + **Monaco 代码与 Diff 视图**
-- **TipTap Markdown**、CSV 表格、Mermaid / SVG 图表与多媒体预览
-- 对话内嵌 **实时 HTML 预览** 与交互式 **A2UI 界面**（表单、图表、卡片）
-- 支持 **带行号引用文件片段** 直接回到对话追问
+- **实时操作可视化**：呈现 Agent 实时动作光标气泡与接管流光边框，浏览/点击/填表一目了然
+- **一键接管与暂停**：遇到登录、二次验证、验证码或人工核对时，点一下立刻接管控制权
+- **HTTPS 优先与深度调试**：页面元素批注追问（**Ask Noomy**）、响应式多端视口切换、多浏览器 Profile 隔离、本地浏览器 Cookie / LocalStorage 导入，以及实时 Console / Network 诊断面板
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 原生多引擎文件与 Diff 工作台
+
+无需在十几个窗口之间切换，直接在对话旁审阅、对比和引用真实成果。
+
+- **多引擎协同渲染**：虚拟化工作区文件树、**Monaco 代码与 Git Diff 对比**、**TipTap 富文本 Markdown**、CSV 表格、Mermaid / SVG 图表与音视频图片预览
+- **精准行号引用追问**：划选文件代码行生成 **带行号引用芯片**，或对任意历史消息做 **分段批注**，精准回到对话继续修订
+- **独立 Review 视图**：集中审阅每次任务产生的代码变更与保存产物
+
+</td>
 <td width="50%" valign="top">
 
 ### Agent · Plan · Goal 与 Subagent 团队
 
-按任务复杂度切换工作模式，突破单对话上下文限制。
+根据任务风险切换执行方式，突破单一对话窗口的上下文瓶颈。
 
-- **Agent** 直接动手执行，**Plan** 先出方案再实施，**Goal** 锁定目标持续推进
-- 复杂调研、编码与审查可拆分为 **并行 Subagent** 分工完成
-- 支持 **定时任务**、跨会话 **本地记忆（Memory）** 与崩溃/重启恢复
-
-</td>
-<td width="50%" valign="top">
-
-### 彻底的模型自由
-
-永远不把工作流绑死在单一厂商身上。
-
-- 接入 **OpenAI、Anthropic、Gemini、DeepSeek、Ollama、LM Studio** 及任意兼容协议与自建网关
-- 同一任务内随时切换模型并调节 **思考强度（Effort）**
-- 失败自动重试、请求级上下文统计与 **系统钥匙串（OS Keychain）** 凭证隔离
+- **三种受控执行契约**：**Agent** 直接动手执行；**Plan** 先只读调研生成不可变方案卡片、经你确认后再放开写入；**Goal** 锁定验收标准后由 Agent 自主规划推进
+- **多 Agent 编排团队**：内置 5 个专业角色并支持自定义 Subagent，支持按角色指定模型、头像与最小权限工具集并行分工
+- **队列插队与崩溃恢复**：任务运行中可继续排队追加指令，随时中断，重启应用后未完成上下文自动恢复
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 插件与 MCP 架构
+### 定时自动化、本地记忆与离线语音
 
-不止给 Agent 加工具，还能扩展整个桌面交互本身。
+把高频工作固化成自动流，随时随地用语音直接发起任务。
 
-- 支持 Tools、Skills、斜杠命令、**MCP Server**、工作台视图、**悬浮 Widget**、主题、语音及后台常驻服务
-- 基于 `.piplug` 标准模块化分发，边界清晰且受权限控制
+- **定时任务（Scheduled Tasks）**：支持按天、按周或自定义周期自动唤醒执行，完整保留每次运行记录与 Transcript
+- **分层本地记忆（Memory）**：区分全局个人记忆与单项目隔离记忆，随时透明查看与编辑，不混淆项目事实
+- **本地离线语音输入**：基于 `transcribe-cpp` 实现全离线语音转文字（支持 Apple Silicon Metal 加速），录音数据全程不出本机
 
 </td>
 <td width="50%" valign="top">
 
-### 本地优先的原生底座
+### 一键迁移、远程 SSH 与加密同步
 
-极速启动、数百会话依然流畅，重要工程数据始终掌握在自己手里。
+无缝承接原有 AI 工具资产，本地与远端开发体验一致。
 
-- 基于原生 **Rust Host Core** + 本地 **SQLite** 持久化
-- 项目、会话记录、配置与日志全部默认保存在本机
-- 敏感操作统一经过 **允许 / 询问 / 拒绝** 权限层管控
+- **主流工具一键导入**：支持直接扫描导入 **Claude Code、Codex、OpenCode 与 Pi** 的本地会话记录、模型配置、Skills 和 MCP Servers
+- **远程 SSH 工作区（RACP）**：直接挂载远端开发机或服务器目录，复用桌面端完整的浏览器、文件与 Agent 工作流
+- **端到端加密配置同步**：通过加密 S3 Vault 在多台设备间同步偏好、Provider、Skills 与插件设置，私密对话与源码本身从不上传
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 324+ 模型目录与彻底的模型自由
+
+模型只是可热插拔的执行引擎，而不是绑定你的牢笼。
+
+- **内置 324+ 服务商/模型目录**：开箱支持 **OpenAI、Anthropic、Gemini、DeepSeek、Ollama、LM Studio** 及任意兼容协议与自建 API 网关
+- **会话内实时调控**：同一对话随时切换模型并调节 **思考/推理强度（Effort）**，内置最高 10 次失败自动重试与精细化上下文用量统计
+
+</td>
+<td width="50%" valign="top">
+
+### 全栈插件体系与 Rust 安全底座
+
+从底层按高扩展、高安全、低延迟标准打造的桌面平台。
+
+- **`.piplug` 全栈扩展平台**：不止扩展 Tool 与 Skill，还可新增命令、工作台视图、**悬浮 Widget**、全局快速启动器（`Option+Space`）、界面主题、MCP Server 与常驻后台服务，并支持本机受控 MCP 接入
+- **Rust Host Core + 本地 SQLite**：数百会话依然秒级响应，**OS Keychain** 隔离保管密钥，敏感操作经过 **允许 / 询问 / 拒绝** 权限门控，支持 **Luminous** 双色主题与 **9 国界面语言**
 
 </td>
 </tr>
@@ -110,15 +137,15 @@ Agent 可在内置浏览器中真实完成访问、点击、填表、滚动与�
 
 > **当前版本：** [`v0.1.9`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9)（`0.1.x` Early Preview） · 支持 **macOS 15+** 与 **Windows 10+ (x64)**
 
-| 平台 | 架构 | 安装包格式 | 直接下载 |
+| 平台 | 芯片 / 架构 | 安装包格式 | 直接下载 |
 | --- | --- | --- | --- |
 | **macOS** | Apple Silicon (`M1`–`M4` / `arm64`) | `.dmg` | [Noomy-0.1.9-arm64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-arm64.dmg) |
 | **macOS** | Intel (`x64`) | `.dmg` | [Noomy-0.1.9-x64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-x64.dmg) |
 | **Windows** | `x64` | 安装向导 `.exe` | [Noomy-Setup-0.1.9.exe](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-Setup-0.1.9.exe) |
 
-> **只需要下载哪个文件？**
+> **我需要下载哪一个？**
 > 普通用户只需下载上方对应的 `.dmg`（macOS）或 `Noomy-Setup-<版本号>.exe`（Windows）。
-> Releases 页面里的 `*-mac.zip`、`latest-mac.yml`、`*.blockmap` 与 `latest.yml` 为应用内自动更新器专用索引与增量文件，无需手动下载。
+> Releases 页面中的 `*-mac.zip`、`latest-mac.yml`、`*.blockmap` 与 `latest.yml` 仅用于应用内自动更新器，无需手动下载。
 
 ---
 
