@@ -4,9 +4,9 @@
 
 # Noomy
 
-### One local-first AI desktop workspace for thinking, building, browsing, and shipping.
+### Make it happen, effortlessly.
 
-**Generative A2UI interfaces, a live built-in browser agent, a multi-engine code & file workbench, parallel Subagent teams, offline voice, remote SSH, and total model freedom — running natively on your machine.**
+**Your AI partner — generative A2UI interfaces, desktop app & browser control, Office & PDF editing, multi-engine code & file tools, parallel Subagent teams, offline voice, remote SSH, and total model freedom.**
 
 <br />
 
@@ -19,7 +19,7 @@
 
 <br />
 
-`AI Desktop Control` · `Office & PDF` · `A2UI Generative UI` · `Live Browser Agent` · `Multi-Engine Workbench` · `Agent / Plan / Goal` · `Subagent Teams` · `Offline Voice` · `Remote SSH` · `Plugin & MCP Platform` · `324+ Models`
+`AI Desktop Control` · `Office & PDF` · `A2UI Generative UI` · `Live Browser Agent` · `Multi-Engine Editor` · `Subagent Teams` · `Offline Voice` · `Remote SSH` · `Plugin & MCP Platform` · `324+ Models`
 
 </div>
 
@@ -29,7 +29,7 @@
 
 Most AI tools leave you copying Markdown between a narrow chat window, terminal tabs, a browser, and half a dozen SaaS dashboards.
 
-**Noomy gives AI agents a complete native desktop operating environment of their own.** Instead of dumping walls of plain text, the agent renders interactive charts, maps, forms, and live HTML right inside the conversation, edits real files and diffs beside it, drives an embedded browser with one-click human takeover, delegates to specialist Subagent teams, works over SSH on remote servers, and keeps every project, credential, and transcript under your roof.
+**Noomy is your AI partner built to get real work done.** Instead of dumping walls of plain text, it renders interactive charts, maps, forms, and live HTML right inside the conversation, edits documents and code beside it, operates desktop apps and an embedded browser with one-click human takeover, delegates to specialist Subagent teams, works over SSH on remote servers, and keeps every project, credential, and transcript under your control.
 
 ---
 
