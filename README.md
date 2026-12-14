@@ -74,12 +74,12 @@ Inspect, edit, and verify deliverables alongside the conversation without juggli
 </td>
 <td width="50%" valign="top">
 
-### Agent · Plan · Goal + Subagent Teams
+### Session Profiles + Subagent Teams
 
-Control how carefully an agent acts — and scale beyond a single context window.
+Adapt automatically to your task — and scale beyond a single context window.
 
-- **Three Execution Contracts**: **Agent** for direct execution, **Plan** for read-only research into an immutable approval plan before any edit runs, and **Goal** for autonomous work against agreed acceptance criteria
-- **Subagent Teams**: 5 built-in specialist roles plus custom roles with per-role model routing, avatars, and isolated tool grants running in parallel
+- **Unified Agent & Session Profiles**: runs seamlessly across **General**, **Office**, and **Coding** profiles with tailored skills, tools, and privacy safeguards
+- **Subagent Teams**: 8 built-in specialist roles plus custom roles with per-role model routing, avatars, and isolated tool grants running in parallel
 - **Queueing & Crash Recovery**: queue follow-ups mid-run, interrupt cleanly, or resume interrupted sessions across restarts
 
 </td>
