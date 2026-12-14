@@ -10,15 +10,16 @@
 
 <br />
 
-**[下载最新版 (`v0.1.9`) →](https://github.com/NextAI-Nova/noomy-release/releases/latest)** &nbsp;·&nbsp;
-**[所有历史版本](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
+**[官方网站 (noomy.bot)](https://www.noomy.bot)** &nbsp;·&nbsp;
+**[官网下载 `v0.3.0` →](https://www.noomy.bot/download)** &nbsp;·&nbsp;
+**[GitHub Releases](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
 **[核心能力一览](#核心能力全景)** &nbsp;·&nbsp;
 **[安装指南（Mac / Win）](#首次安装与启动说明)** &nbsp;·&nbsp;
 **[English](README.md)**
 
 <br />
 
-`A2UI 生成式界面` · `内置浏览器 Agent` · `多引擎工作台` · `Agent / Plan / Goal` · `Subagent 团队` · `离线语音` · `远程 SSH` · `插件与 MCP 平台` · `324+ 模型生态`
+`AI 桌面操作` · `Office / PDF 预览与编辑` · `A2UI 生成式界面` · `内置浏览器 Agent` · `多引擎工作台` · `Agent / Plan / Goal` · `Subagent 团队` · `离线语音` · `远程 SSH` · `插件与 MCP 平台` · `324+ 模型生态`
 
 </div>
 
@@ -49,26 +50,26 @@
 </td>
 <td width="50%" valign="top">
 
-### 看得见的内置浏览器 Agent
+### 看得见的内置浏览器与 AI 桌面操作
 
-把浏览器直接装进工作台里——Agent 的每一步操作都透明可控。
+把浏览器与可控的桌面操作能力装进工作台里——AI 的每一步操作都透明可控。
 
-- **实时操作可视化**：呈现 Agent 实时动作光标气泡与接管流光边框，浏览/点击/填表一目了然
-- **一键接管与暂停**：遇到登录、二次验证、验证码或人工核对时，点一下立刻接管控制权
-- **HTTPS 优先与深度调试**：页面元素批注追问（**Ask Noomy**）、响应式多端视口切换、多浏览器 Profile 隔离、本地浏览器 Cookie / LocalStorage 导入，以及实时 Console / Network 诊断面板
+- **AI 直接帮你操作电脑桌面**：可打开指定应用、点击按钮、输入文字并完成多步操作；期间提供实时小窗预览与光标位置提示，点小窗即可直切原应用，全程受权限边界保护
+- **实时浏览器可视化与一键接管**：呈现 Agent 实时动作光标气泡与接管流光边框；遇到登录、二次验证或验证码时随时一键接管控制权
+- **HTTPS 优先与深度调试**：页面元素批注追问（**Ask Noomy**）、响应式视口切换、多 Profile 隔离、本地浏览器 Cookie / LocalStorage 导入，以及实时 Console / Network 诊断面板
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 原生多引擎文件与 Diff 工作台
+### 原生多引擎文件、Office 与 Diff 工作台
 
-无需在十几个窗口之间切换，直接在对话旁审阅、对比和引用真实成果。
+无需在十几个窗口之间切换，直接在对话旁审阅、编辑和引用真实成果。
 
+- **应用内预览与修改 Office / PDF**：支持直接预览 Word（`.docx` / `.doc`）、PowerPoint（`.pptx`）、Excel（`.xlsx` / `.xls` / `.xlsm`）与 PDF，可在对话中让 AI 尽量保留原排版进行修改，并生成一目了然的改动回执
 - **多引擎协同渲染**：虚拟化工作区文件树、**Monaco 代码与 Git Diff 对比**、**TipTap 富文本 Markdown**、CSV 表格、Mermaid / SVG 图表与音视频图片预览
-- **精准行号引用追问**：划选文件代码行生成 **带行号引用芯片**，或对任意历史消息做 **分段批注**，精准回到对话继续修订
-- **独立 Review 视图**：集中审阅每次任务产生的代码变更与保存产物
+- **精准引用与 Review 视图**：划选文档段落、表格或代码行即可带着 **带编号引用** 回到对话提问，并在 Review 视图集中审阅改动
 
 </td>
 <td width="50%" valign="top">
@@ -133,27 +134,28 @@
 
 ---
 
-## 下载 `v0.1.9`
+## 下载 `v0.3.0`
 
-> **当前版本：** [`v0.1.9`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9)（`0.1.x` Early Preview） · 支持 **macOS 15+** 与 **Windows 10+ (x64)**
+> **官网主站与下载页（推荐）：** **[www.noomy.bot/download](https://www.noomy.bot/download)**（[官网首页](https://www.noomy.bot)）
+> **GitHub 镜像版本：** [`v0.3.0`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.3.0)（`0.3.x`） · 支持 **macOS 15+** 与 **Windows 10+ (x64)**
 
-| 平台 | 芯片 / 架构 | 安装包格式 | 直接下载 |
+| 平台 | 芯片 / 架构 | 安装包格式 | GitHub 镜像直链 |
 | --- | --- | --- | --- |
-| **macOS** | Apple Silicon (`M1`–`M4` / `arm64`) | `.dmg` | [Noomy-0.1.9-arm64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-arm64.dmg) |
-| **macOS** | Intel (`x64`) | `.dmg` | [Noomy-0.1.9-x64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-x64.dmg) |
-| **Windows** | `x64` | 安装向导 `.exe` | [Noomy-Setup-0.1.9.exe](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-Setup-0.1.9.exe) |
+| **macOS** | Apple Silicon (`M1`–`M4` / `arm64`) | `.dmg` | [Noomy-0.3.0-arm64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.3.0/Noomy-0.3.0-arm64.dmg) |
+| **macOS** | Intel (`x64`) | `.dmg` | [Noomy-0.3.0-x64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.3.0/Noomy-0.3.0-x64.dmg) |
+| **Windows** | `x64` | 安装向导 `.exe` | [Noomy-Setup-0.3.0.exe](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.3.0/Noomy-Setup-0.3.0.exe) |
 
 > **我需要下载哪一个？**
-> 普通用户只需下载上方对应的 `.dmg`（macOS）或 `Noomy-Setup-<版本号>.exe`（Windows）。
+> 普通用户推荐优先通过 **[noomy.bot/download](https://www.noomy.bot/download)** 下载，或下载上方对应的 `.dmg`（macOS）与 `Noomy-Setup-0.3.0.exe`（Windows）。
 > Releases 页面中的 `*-mac.zip`、`latest-mac.yml`、`*.blockmap` 与 `latest.yml` 仅用于应用内自动更新器，无需手动下载。
 
 ---
 
 ## 首次安装与启动说明
 
-Noomy 目前处于 **Early Preview（`0.1.x`）** 阶段，现阶段安装包**尚未购买 Apple Developer ID 公证证书与 Windows 代码签名证书**（macOS 安装包使用本地 ad-hoc 完整性签名）。
+Noomy 目前处于 **`0.3.x`** 发布阶段，现阶段安装包**尚未购买 Apple Developer ID 公证证书与 Windows 代码签名证书**（macOS 安装包使用无证书 `ad-hoc` 完整性签名）。
 
-因此首次打开时系统会弹出安全拦截提示，这属于未公证软件的正常现象。请务必仅从本仓库 [Releases 页面](https://github.com/NextAI-Nova/noomy-release/releases) 下载，并可核对发布页提供的 SHA-256 校验值。
+因此首次打开时系统会弹出安全拦截提示，这属于未公证软件的正常现象。请务必仅从 [noomy.bot/download](https://www.noomy.bot/download) 或本仓库 [Releases 页面](https://github.com/NextAI-Nova/noomy-release/releases) 下载，并可核对发布页提供的 SHA-256 校验值。
 
 ### macOS（`macOS 15 Sequoia` 及以上版本）
 
@@ -194,23 +196,25 @@ xattr -cr /Applications/Noomy.app
 
 ---
 
-## `v0.1.9` 更新亮点
+## `v0.3.0` 更新亮点
 
-- **Luminous 全新视觉体系**：全面升级桌面主题与流体品牌视觉，重构带厂商图标与思考强度选择的模型选择器，新增退出长按确认 HUD 与可切换启动动画。
-- **内置浏览器与 Agent 接管升级**：强化附件与重定向恢复，公网域名默认采用 HTTPS 优先加载，升级 Agent 实时操作光标气泡与边框流光接管体验。
-- **原生多引擎文件工作台**：引入虚拟化资源管理器、Monaco 代码与 Diff 视图、TipTap Markdown、CSV 表格、Mermaid/SVG、多媒体预览及带行号引用回聊功能。
-- **独立身份与钥匙串隔离**：完成 Noomy 品牌标识与双模式服务端点迁移，开发版与正式版 macOS Keychain 存储彻底隔离。
+- **让 AI 直接帮你操作电脑桌面**：AI 现在可以打开应用、点击按钮和输入文字，并完成连续多步桌面任务；操作期间在角落显示实时小窗和品牌光标，点一下就能切回正在操作的应用，全程受清晰的权限开关与范围保护。
+- **直接在 Noomy 里预览和修改 Office 与 PDF**：支持应用内预览 Word（`.docx` / `.doc`）、PowerPoint（`.pptx`）、Excel（`.xlsx` / `.xls` / `.xlsm`）与 PDF；可在对话里让 AI 尽量保留原排版修改文档，并划选内容带着编号引用提问。
+- **更安心的权限确认与更快的更新通道**：安装包下载与自动更新全面切换至 [`noomy.bot`](https://www.noomy.bot)；安装本地插件前会先展示权限摘要，启用完全访问权限前也会先向你确认。
+- **更懂你的习惯，对话与界面更顺手**：新增工作偏好引导，记住常用的模型上下文与思考深度设置，自动过滤本地路径和密钥不写入长期记忆；同时优化了可展开长输入框、本地化菜单、设置页打开速度和窗口状态记忆。
 
-完整更新日志见 [`v0.1.9` 发布详情](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9)。
+完整更新日志见 [`v0.3.0` 发布详情](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.3.0)。
 
 ---
 
 ## 关于本仓库
 
-本公开仓库**仅用于托管 Noomy 官方编译安装包与自动更新源**，不包含应用源代码。所有安装包均在发布前完成校验，SHA-256 校验值可在每个版本的 Assets 列表中查看。
+Noomy 官方网站与主下载入口：**[https://www.noomy.bot](https://www.noomy.bot)**（[noomy.bot/download](https://www.noomy.bot/download)）。
+
+本公开仓库作为 **GitHub 分发镜像**，**仅托管 Noomy 官方编译安装包与自动更新源**，不包含应用源代码。所有安装包均在发布前完成校验，SHA-256 校验值可在每个版本的 Assets 列表中查看。
 
 <div align="center">
 
-**[立即下载 Noomy `v0.1.9` →](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9)** &nbsp;·&nbsp; **[English](README.md)**
+**[官方网站 (noomy.bot)](https://www.noomy.bot)** &nbsp;·&nbsp; **[官网下载 `v0.3.0` →](https://www.noomy.bot/download)** &nbsp;·&nbsp; **[GitHub Release `v0.3.0`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.3.0)** &nbsp;·&nbsp; **[English](README.md)**
 
 </div>

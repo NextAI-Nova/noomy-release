@@ -10,15 +10,16 @@
 
 <br />
 
-**[Download Latest (`v0.1.9`) →](https://github.com/NextAI-Nova/noomy-release/releases/latest)** &nbsp;·&nbsp;
-**[All Releases](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
+**[Official Website (noomy.bot)](https://www.noomy.bot)** &nbsp;·&nbsp;
+**[Download `v0.3.0` →](https://www.noomy.bot/download)** &nbsp;·&nbsp;
+**[GitHub Releases](https://github.com/NextAI-Nova/noomy-release/releases)** &nbsp;·&nbsp;
 **[Capabilities](#what-noomy-can-do)** &nbsp;·&nbsp;
 **[Install Guide](#first-launch--installation-guide)** &nbsp;·&nbsp;
 **[简体中文](README.zh-CN.md)**
 
 <br />
 
-`A2UI Generative UI` · `Live Browser Agent` · `Multi-Engine Workbench` · `Agent / Plan / Goal` · `Subagent Teams` · `Offline Voice` · `Remote SSH` · `Plugin & MCP Platform` · `324+ Models`
+`AI Desktop Control` · `Office & PDF` · `A2UI Generative UI` · `Live Browser Agent` · `Multi-Engine Workbench` · `Agent / Plan / Goal` · `Subagent Teams` · `Offline Voice` · `Remote SSH` · `Plugin & MCP Platform` · `324+ Models`
 
 </div>
 
@@ -49,12 +50,12 @@ Agents communicate with real interactive interfaces — not static text walls.
 </td>
 <td width="50%" valign="top">
 
-### Live Built-in Browser Agent
+### Live Built-in Browser & Desktop Control
 
-An embedded Chromium workbench your agent drives in plain sight — ready for you to step in anytime.
+An embedded Chromium workbench and native desktop control that AI operates in plain sight — ready for you to step in anytime.
 
-- **Visible Live Execution**: follows the agent with real-time cursor action bubbles and a flowing edge aura
-- **1-Click Takeover & Pause**: take the wheel instantly for logins, 2FA, CAPTCHAs, or manual inspection
+- **AI Desktop Control**: launch apps, click buttons, type text, and run multi-step desktop tasks with a live corner preview window, branded cursor focus, and clear permission confirmation prompts
+- **Visible Browser Execution & 1-Click Takeover**: follows the agent with real-time cursor action bubbles and a flowing edge aura; take the wheel instantly for logins, 2FA, or CAPTCHAs
 - **HTTPS-First & Inspectable**: element annotation (**Ask Noomy**), responsive device presets, isolated browser profiles, Chrome/Safari/local session import (cookies & LocalStorage), and live Console/Network diagnostics
 
 </td>
@@ -62,13 +63,13 @@ An embedded Chromium workbench your agent drives in plain sight — ready for yo
 <tr>
 <td width="50%" valign="top">
 
-### Native Multi-Engine File & Diff Workbench
+### Native Multi-Engine File, Office & Diff Workbench
 
 Inspect, edit, and verify deliverables alongside the conversation without juggling extra windows.
 
-- **Multi-Engine Viewers**: virtualized workspace explorer, **Monaco code & Git diff viewer**, **TipTap rich Markdown**, CSV tables, Mermaid/SVG diagrams, audio/video/image viewers
-- **Precision Quoting**: select exact lines and attach **numbered file quotes** or **message excerpt annotations** straight into your next prompt
-- **Review Artifacts**: track workspace diffs and generated outputs per session
+- **Office & PDF Preview & Chat Edits**: open Word (`.docx` / `.doc`), PowerPoint (`.pptx`), Excel (`.xlsx` / `.xls` / `.xlsm`), and PDF files in-app, and ask AI to edit documents or styled spreadsheets while preserving existing layouts
+- **Multi-Engine Viewers**: virtualized workspace explorer, **Monaco code & Git diff viewer**, **TipTap rich Markdown**, CSV tables, Mermaid/SVG diagrams, and audio/video/image viewers
+- **Precision Quoting & Review**: highlight passages or exact lines to attach **numbered citations** or **file quotes** into your next prompt, and review workspace diffs per session
 
 </td>
 <td width="50%" valign="top">
@@ -133,27 +134,28 @@ Built from the ground up as an extensible, high-speed local platform.
 
 ---
 
-## Download `v0.1.9`
+## Download `v0.3.0`
 
-> **Current Release:** [`v0.1.9`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9) (`0.1.x` Early Preview) · Supports **macOS 15+** & **Windows 10+ (x64)**
+> **Official Download & Updates (Recommended):** **[www.noomy.bot/download](https://www.noomy.bot/download)** ([Official Website](https://www.noomy.bot))
+> **GitHub Mirror:** [`v0.3.0`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.3.0) (`0.3.x`) · Supports **macOS 15+** & **Windows 10+ (x64)**
 
-| Platform | Architecture | Installer | Direct Download |
+| Platform | Architecture | Installer | Official Mirror (GitHub) |
 | --- | --- | --- | --- |
-| **macOS** | Apple Silicon (`M1`–`M4` / `arm64`) | `.dmg` | [Noomy-0.1.9-arm64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-arm64.dmg) |
-| **macOS** | Intel (`x64`) | `.dmg` | [Noomy-0.1.9-x64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-0.1.9-x64.dmg) |
-| **Windows** | `x64` | Setup `.exe` | [Noomy-Setup-0.1.9.exe](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.1.9/Noomy-Setup-0.1.9.exe) |
+| **macOS** | Apple Silicon (`M1`–`M4` / `arm64`) | `.dmg` | [Noomy-0.3.0-arm64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.3.0/Noomy-0.3.0-arm64.dmg) |
+| **macOS** | Intel (`x64`) | `.dmg` | [Noomy-0.3.0-x64.dmg](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.3.0/Noomy-0.3.0-x64.dmg) |
+| **Windows** | `x64` | Setup `.exe` | [Noomy-Setup-0.3.0.exe](https://github.com/NextAI-Nova/noomy-release/releases/download/v0.3.0/Noomy-Setup-0.3.0.exe) |
 
 > **Which file should I download?**
-> End users only need the `.dmg` (macOS) or `Noomy-Setup-<version>.exe` (Windows) above.
+> End users are recommended to download from **[noomy.bot/download](https://www.noomy.bot/download)**, or pick the `.dmg` (macOS) / `Noomy-Setup-0.3.0.exe` (Windows) mirror above.
 > `*-mac.zip`, `latest-mac.yml`, `*.blockmap`, and `latest.yml` on the Releases page are updater metadata files used automatically by Noomy's in-app updater.
 
 ---
 
 ## First-Launch & Installation Guide
 
-Noomy is currently in **Early Preview (`0.1.x`)**. At this stage, installers carry **no paid Apple Developer ID notarization or Windows Authenticode certificate** (macOS builds use an ad-hoc integrity signature).
+Noomy is currently in the **`0.3.x`** release line. At this stage, installers carry **no paid Apple Developer ID notarization or Windows Authenticode certificate** (macOS bundles use an `ad-hoc` integrity signature).
 
-Because of this, macOS and Windows display a standard first-launch trust prompt. Only download installers from [NextAI-Nova/noomy-release](https://github.com/NextAI-Nova/noomy-release/releases), where GitHub publishes the SHA-256 digest for every asset.
+Because of this, macOS and Windows display a standard first-launch trust prompt. Only download installers from [noomy.bot/download](https://www.noomy.bot/download) or [NextAI-Nova/noomy-release](https://github.com/NextAI-Nova/noomy-release/releases), where SHA-256 checksums are published for every asset.
 
 ### macOS (`macOS 15 Sequoia` and later)
 
@@ -194,23 +196,25 @@ Then launch **Noomy** normally from Applications or Spotlight.
 
 ---
 
-## What's New in `v0.1.9`
+## What's New in `v0.3.0`
 
-- **Luminous Visual Refresh**: Updated desktop themes, fluid brand identity, model picker with provider logos and effort controls, hold-to-quit HUD, and selectable startup animations.
-- **Built-in Browser Agent Upgrades**: Hardened attachment/redirect recovery, HTTPS-first loading for public domains, and live Agent takeover pointer bubbles with a flowing edge aura.
-- **Native Multi-Engine File Workbench**: Virtualized explorer, Monaco code/diff viewer, TipTap Markdown, CSV, Mermaid/SVG, media viewers, and numbered file quotes to chat.
-- **Identity & Keychain Isolation**: Complete Noomy workspace identity with isolated macOS development Keychain storage.
+- **Let AI Operate Apps on Your Desktop**: AI can now launch apps, click buttons, type text, and run multi-step desktop tasks, with a live corner preview window, one-click switching back to the active app, and clear permission prompts.
+- **Preview and Edit Office & PDF Files Inside Noomy**: Open Word (`.docx` / `.doc`), PowerPoint (`.pptx`), Excel (`.xlsx` / `.xls` / `.xlsm`), and PDF files right inside Noomy, ask AI to edit documents while keeping existing layouts, and attach numbered citations from selected text.
+- **Clearer Permissions & Faster Updates**: Installer downloads and automatic updates now run through [`noomy.bot`](https://www.noomy.bot); local plugins display a clear permission summary before trust, and turning on full access requires explicit confirmation.
+- **Smarter Preferences & Everyday Polish**: Adds a work-preferences setup guide, remembers preferred model context and thinking settings, keeps private details like local file paths and keys out of memory, and polishes the expandable composer, localized menus, Settings speed, and remembered window states.
 
-Full release details: [`v0.1.9`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9).
+Full release details: [`v0.3.0`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.3.0).
 
 ---
 
 ## About This Repository
 
-This public repository distributes **official compiled installers and auto-updater feeds** for **Noomy** only — source code is not hosted here. Every asset is verified before upload, with SHA-256 checksums published directly in each release's **Assets**.
+Official website and download portal: **[https://www.noomy.bot](https://www.noomy.bot)** ([noomy.bot/download](https://www.noomy.bot/download)).
+
+This public repository serves as the GitHub mirror for **official compiled installers and auto-updater feeds** of **Noomy** — source code is not hosted here. Every asset is verified before upload, with SHA-256 checksums published directly in each release's **Assets**.
 
 <div align="center">
 
-**[Download Noomy `v0.1.9` →](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.1.9)** &nbsp;·&nbsp; **[简体中文](README.zh-CN.md)**
+**[Official Website (noomy.bot)](https://www.noomy.bot)** &nbsp;·&nbsp; **[Download `v0.3.0` →](https://www.noomy.bot/download)** &nbsp;·&nbsp; **[GitHub Release `v0.3.0`](https://github.com/NextAI-Nova/noomy-release/releases/tag/v0.3.0)** &nbsp;·&nbsp; **[简体中文](README.zh-CN.md)**
 
 </div>
